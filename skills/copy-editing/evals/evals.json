@@ -125,6 +125,32 @@
         "Gives a short reason for the change"
       ],
       "files": []
+    },
+    {
+      "id": 10,
+      "prompt": "校对这段首页文案：\n\n我们的SaaS平台帮助企业提升效率。使用我们的AI-Powered分析功能,您可以实时查看数据。已有5000+企业客户选择了我们!!! 立即注册,免费试用14天。",
+      "expected_output": "Should detect that the copy is Chinese and run Sweep 8 (Typesetting) alongside the other sweeps. Should fix: missing spaces between Chinese and Latin (我们的SaaS平台 -> 我们的 SaaS 平台), missing space between Chinese and digits (已有5000+企业 -> 已有 5000+ 企业), half-width comma in a Chinese sentence (分析功能,您可以 -> 分析功能，您可以; 立即注册,免费试用 -> 立即注册，免费试用), stacked punctuation (选择了我们!!! -> 选择了我们！). Should keep 'SaaS', 'AI-Powered', and '14' as Latin text, not translate or alter them. Should also apply the regular sweeps where relevant (the copy is generic company-speak).",
+      "assertions": [
+        "Detects Chinese copy and applies Sweep 8",
+        "Adds spaces between Chinese and Latin text",
+        "Adds spaces between Chinese and digits",
+        "Converts half-width commas in Chinese sentences to full-width",
+        "Collapses stacked exclamation marks",
+        "Leaves Latin product terms unchanged"
+      ],
+      "files": []
+    },
+    {
+      "id": 11,
+      "prompt": "只改标题，其余别动。\n\n标题：让团队协作更简单\n副标题：我们的工具集成Slack和Notion,支持100人同时在线编辑。\n正文：从2020年至今,我们已经服务了超过3000家企业客户。",
+      "expected_output": "Should treat this as a point edit (Situation C): rewrite only the headline and skip the sweeps, including Sweep 8. Should NOT silently fix the typesetting problems in the subhead and body (missing spaces around Slack, Notion, 100, 2020, 3000; half-width commas). May mention them in one line at the end without fixing them. Should return just the new headline with a one-line reason.",
+      "assertions": [
+        "Changes only the headline",
+        "Does not run Sweep 8 or fix typesetting in the subhead and body",
+        "Returns only the headline with a short reason",
+        "May note the typesetting issues in one line without fixing them"
+      ],
+      "files": []
     }
   ]
 }

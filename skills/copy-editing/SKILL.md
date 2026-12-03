@@ -1,8 +1,8 @@
 ---
 name: copy-editing
-description: "When the user wants to edit, tighten, proofread, or refresh existing copy, or asks whether to keep, cut, or change a line in it, without rewriting from scratch. Every edit removes AI tells: 'it's not X, it's Y' reveals, 'no X, no Y, no Z' lists, and sentences that trail into extra comma clauses. A request to fix one line gets a point edit to that line only. For new copy, see copywriting."
+description: "When the user wants to edit, tighten, proofread, or refresh existing copy, or asks whether to keep, cut, or change a line in it, without rewriting from scratch. Every edit removes AI tells: 'it's not X, it's Y' reveals, 'no X, no Y, no Z' lists, and sentences that trail into extra comma clauses. A request to fix one line gets a point edit to that line only. For Chinese or mixed Chinese-English copy, also fixes CJK-Latin spacing and punctuation width. For new copy, see copywriting."
 metadata:
-  version: 2.2.4
+  version: 2.3.0
 ---
 
 # Copy Editing
@@ -258,6 +258,12 @@ For every statement, ask "Okay, so what?" If the copy doesn't answer that questi
 
 ---
 
+### Sweep 8: Typesetting (Chinese and mixed copy only)
+
+**Focus:** Are spaces, punctuation marks, and digits written correctly? Skip for pure English copy. On copy that contains Chinese, fix these directly rather than flagging them: a space between Chinese and Latin letters or numbers on both sides, no space next to full-width punctuation, full-width punctuation in Chinese sentences (half-width inside an English phrase), no stacked punctuation, half-width digits. Quote style (corner `「」` or curly `“”`) is a project choice: follow the brand's existing one and don't mix. **Rules, exceptions, and grep-ready search patterns**: [references/typographic-conventions.md](references/typographic-conventions.md)
+
+---
+
 ## Expert Panel Scoring
 
 Use this after completing the Seven Sweeps for an additional quality gate. For high-stakes copy (landing pages, launch emails, sales pages), a multi-persona expert review catches issues that a single perspective misses.
@@ -359,6 +365,7 @@ Use these for faster reviews when a full seven-sweep process isn't needed.
 - Strong opening sentences
 - Logical flow between paragraphs
 - White space for scannability
+- Consistent typography: for Chinese or mixed copy, CJK-Latin spacing and punctuation width (see Sweep 8)
 
 ### AI-Tell Check
 
@@ -450,7 +457,8 @@ This iterative process ensures each edit doesn't create new problems while respe
 
 - [Plain English Alternatives](references/plain-english-alternatives.md): Replace complex words with simpler alternatives
 - [Content Refresh](references/content-refresh.md): SERP gap analysis, full checklist, refresh vs. rewrite matrix, and cadence guide
-- [Copy Editing Checklist](references/checklist.md): Full QA checklist across all seven sweeps plus the AI-tell check
+- [Copy Editing Checklist](references/checklist.md): Full QA checklist across all seven sweeps, the typesetting pass, and the AI-tell check
+- [Typographic Conventions](references/typographic-conventions.md): CJK-Latin spacing, punctuation width, and digits for Chinese and mixed copy, with grep-ready search patterns
 
 ---
 

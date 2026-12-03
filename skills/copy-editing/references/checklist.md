@@ -82,6 +82,22 @@ Decide what you were handed before running any sweep. The mode sets how much you
 - [ ] Next steps are crystal clear
 - [ ] Risk reversals stated (guarantee, trial, etc.)
 
+## Typesetting (Sweep 8)
+
+Run this only on copy that contains Chinese, including Chinese mixed with English or numbers. Skip it for pure English copy. Full rules and search patterns: [typographic-conventions.md](typographic-conventions.md).
+
+- [ ] A space between Chinese and Latin letters, both sides (`在 LeanCloud 上`, not `在LeanCloud上`)
+- [ ] A space between Chinese and numbers (`5000 元`, not `5000元`)
+- [ ] A space between a number and its unit (`10 Gbps`, not `10Gbps`); none before `°` or `%`
+- [ ] No space next to full-width punctuation (`iPhone，好开心`, not `iPhone ，好开心`)
+- [ ] Chinese sentences use full-width punctuation (`，。！？`, not `,.!?`)
+- [ ] English phrases inside Chinese text keep half-width punctuation (`「Stay hungry, stay foolish.」`)
+- [ ] No stacked punctuation (one `！` or `？`, or `？！` once)
+- [ ] Digits are half-width (`1000`, not `１０００`)
+- [ ] Proper nouns match the owner's capitalization (`GitHub`, not `github`)
+- [ ] Quote style is one kind per document (corner `「」` or curly `“”`)
+- [ ] Product names, degree and percent signs, code spans, and URLs left as written (see Leave alone)
+
 ## AI Tells
 
 - [ ] No "it's not X, it's Y" or "not because X, because Y" reveals
