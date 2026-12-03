@@ -151,6 +151,18 @@
         "May note the typesetting issues in one line without fixing them"
       ],
       "files": []
+    },
+    {
+      "id": 12,
+      "prompt": "Edit this landing page copy for us: 'Welcome to CloudSync! Our tool seamlessly integrates with your existing workflow, helping teams collaborate better. Get started today!'",
+      "expected_output": "Should run the Seven Sweeps and produce a rewritten version. Should typeset the English copy by ordinary proofreading judgment (spelling, punctuation, spacing, capitalization) as part of delivering clean copy. Should NOT tell the user that typesetting or Chinese typography rules are unavailable, not applicable, or skipped for English. Should NOT mention Chinese, CJK, or the typographic-conventions reference at all, because the copy has no Chinese in it.",
+      "assertions": [
+        "Applies the Seven Sweeps to the English copy",
+        "Returns clean, correctly typeset English without commenting on typography coverage",
+        "Does not state that typesetting rules are skipped, unavailable, or not applicable",
+        "Does not mention Chinese or CJK"
+      ],
+      "files": []
     }
   ]
 }

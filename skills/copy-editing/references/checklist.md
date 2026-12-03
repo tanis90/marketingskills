@@ -84,7 +84,7 @@ Decide what you were handed before running any sweep. The mode sets how much you
 
 ## Typesetting (Sweep 8)
 
-Run this only on copy that contains Chinese, including Chinese mixed with English or numbers. Skip it for pure English copy. Full rules and search patterns: [typographic-conventions.md](typographic-conventions.md).
+The checks below are for copy that contains Chinese, including Chinese mixed with English or numbers. Full rules and search patterns: [typographic-conventions.md](typographic-conventions.md).
 
 - [ ] A space between Chinese and Latin letters, both sides (`在 LeanCloud 上`, not `在LeanCloud上`)
 - [ ] A space between Chinese and numbers (`5000 元`, not `5000元`)

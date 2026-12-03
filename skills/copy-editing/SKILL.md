@@ -258,9 +258,9 @@ For every statement, ask "Okay, so what?" If the copy doesn't answer that questi
 
 ---
 
-### Sweep 8: Typesetting (Chinese and mixed copy only)
+### Sweep 8: Typesetting
 
-**Focus:** Are spaces, punctuation marks, and digits written correctly? Skip for pure English copy. On copy that contains Chinese, fix these directly rather than flagging them: a space between Chinese and Latin letters or numbers on both sides, no space next to full-width punctuation, full-width punctuation in Chinese sentences (half-width inside an English phrase), no stacked punctuation, half-width digits. Quote style (corner `「」` or curly `“”`) is a project choice: follow the brand's existing one and don't mix. **Rules, exceptions, and grep-ready search patterns**: [references/typographic-conventions.md](references/typographic-conventions.md)
+**Focus:** Are spaces, punctuation marks, and digits written correctly? On copy that contains Chinese, fix these directly rather than flagging them: a space between Chinese and Latin letters or numbers on both sides, no space next to full-width punctuation, full-width punctuation in Chinese sentences (half-width inside an English phrase), no stacked punctuation, half-width digits. Quote style (corner `「」` or curly `“”`) is a project choice: follow the brand's existing one and don't mix. **Rules, exceptions, and grep-ready search patterns**: [references/typographic-conventions.md](references/typographic-conventions.md)
 
 ---
 
@@ -365,7 +365,7 @@ Use these for faster reviews when a full seven-sweep process isn't needed.
 - Strong opening sentences
 - Logical flow between paragraphs
 - White space for scannability
-- Consistent typography: for Chinese or mixed copy, CJK-Latin spacing and punctuation width (see Sweep 8)
+- Consistent typography: CJK-Latin spacing and punctuation width where the copy contains Chinese (see Sweep 8)
 
 ### AI-Tell Check
 
@@ -458,7 +458,7 @@ This iterative process ensures each edit doesn't create new problems while respe
 - [Plain English Alternatives](references/plain-english-alternatives.md): Replace complex words with simpler alternatives
 - [Content Refresh](references/content-refresh.md): SERP gap analysis, full checklist, refresh vs. rewrite matrix, and cadence guide
 - [Copy Editing Checklist](references/checklist.md): Full QA checklist across all seven sweeps, the typesetting pass, and the AI-tell check
-- [Typographic Conventions](references/typographic-conventions.md): CJK-Latin spacing, punctuation width, and digits for Chinese and mixed copy, with grep-ready search patterns
+- [Typographic Conventions](references/typographic-conventions.md): CJK-Latin spacing, punctuation width, and digits, with grep-ready search patterns
 
 ---
 

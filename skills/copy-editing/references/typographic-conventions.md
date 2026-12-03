@@ -10,7 +10,7 @@ These are conventions, not grammar. A sentence that breaks one is still correct 
 - **Project style**: neither choice is wrong. Pick one and hold it across the page, the site, and the campaign. A document that mixes both is the problem, not the choice.
 - **Leave alone**: looks like a violation but is correct.
 
-These rules don't apply to pure English text. Don't add spaces inside an English sentence, and don't convert a quote that is entirely in English to full-width punctuation.
+These rules are for copy that contains Chinese, including Chinese mixed with English or numbers. A quote that is entirely in English keeps its own punctuation.
 
 ---
 
